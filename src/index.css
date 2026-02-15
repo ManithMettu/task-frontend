@@ -1,0 +1,12 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+body {
+  @apply bg-slate-100 text-slate-800 font-sans antialiased min-h-screen;
+}
+
+/* Drag preview */
+.dnd-dragging {
+  @apply opacity-90 rotate-1 shadow-xl;
+}
